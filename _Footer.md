@@ -5,7 +5,7 @@
 [开源中国][oschina]
 [LUPA开源社区][lupa]
 [博客园][cnblogs]   
-**其他Git平台**
+**国内Git平台**
 [CODE@CSDN][csdn]
 [Git@OSC代码托管][gitosc]
 [GitCafe][gitcafe]
