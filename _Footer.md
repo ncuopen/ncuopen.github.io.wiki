@@ -15,7 +15,7 @@
 [搜狐开源镜像][mirrsohu]
 [网易开源镜像][mirr163]
 [开源中国镜像站][mirrosc]
-*************
+
 [chinaunix]:http://www.chinaunix.net/
 [cnblogs]:http://www.cnblogs.com/
 [codecsdn]:https://code.csdn.net/
