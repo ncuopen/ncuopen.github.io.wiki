@@ -1,11 +1,17 @@
-**友情链接**
+**友情链接**  
+**国内网站**
 [Linux伊甸园论坛][linuxeden]
 [ChinaUnix][chinaunix]
 [Linux中国][linuxcn] 
-[CSDN][csdn]
 [开源中国][oschina]
-[LUPA开源社区][lupa]  
-**国内Git平台**
+[LUPA开源社区][lupa]
+[CSDN][csdn]  
+**国外网站**
+[Linux.com][linuxcom]
+[TLDP][tldp]
+[Linux.org][linuxorg]
+[Linux Forums][linuxforums]  
+**国内Git**
 [CODE@CSDN][csdn]
 [Git@OSC代码托管][gitosc]
 [GitCafe][gitcafe]
@@ -15,17 +21,21 @@
 [搜狐开源镜像][mirrsohu]
 [网易开源镜像][mirr163]
 [开源中国镜像站][mirrosc]  
-**国外Linux网站**
-[Linux.com][linuxcom]
-[Linux.org][linuxorg]
-[Linux Forums][linuxforums]
+**发行版**
+[CentOS][centos] 
+[RedHat][redhat]
+[Ubuntu][ubuntu]
+[Debian][debian]
+[S.U.S.E][suse]  
 
 <!--网址以字典序排序-->
+[centos]:http://www.centos.org/
 [chinaunix]:http://www.chinaunix.net/
 [cnblogs]:http://www.cnblogs.com/
 [codecsdn]:https://code.csdn.net/
 [coding]:https://coding.net/home.html
 [csdn]:http://www.csdn.net/
+[debian]:http://www.debian.org/
 [gitcafe]:https://gitcafe.com/
 [gitosc]:http://git.oschina.net/
 [linuxcn]:http://linux.cn/
@@ -39,3 +49,7 @@
 [mirrosc]:http://mirrors.oschina.net/
 [mirrustc]:http://mirrors.ustc.edu.cn/
 [oschina]:http://www.oschina.net/
+[redhat]:http://www.redhat.com
+[suse]:http://www.suse.com/
+[tldp]:http://tldp.org/
+[ubuntu]:http://www.ubuntu.com
