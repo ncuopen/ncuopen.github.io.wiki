@@ -26,7 +26,7 @@
 [RedHat][redhat]
 [Ubuntu][ubuntu]
 [Debian][debian]
-[S.U.S.E][suse]  
+[SUSE][suse]  
 
 <!--网址以字典序排序-->
 [centos]:http://www.centos.org/
