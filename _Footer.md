@@ -1,10 +1,10 @@
 **友情链接**
+[Linux伊甸园论坛][linuxeden]
 [ChinaUnix][chinaunix]
 [Linux中国][linuxcn] 
 [CSDN][csdn]
 [开源中国][oschina]
-[LUPA开源社区][lupa]
-[博客园][cnblogs]   
+[LUPA开源社区][lupa]  
 **国内Git平台**
 [CODE@CSDN][csdn]
 [Git@OSC代码托管][gitosc]
@@ -14,8 +14,13 @@
 [中科大镜像][mirrustc]
 [搜狐开源镜像][mirrsohu]
 [网易开源镜像][mirr163]
-[开源中国镜像站][mirrosc]
+[开源中国镜像站][mirrosc]  
+**国外Linux网站**
+[Linux.com][linuxcom]
+[Linux.org][linuxorg]
+[Linux Forums][linuxforums]
 
+<!--网址以字典序排序-->
 [chinaunix]:http://www.chinaunix.net/
 [cnblogs]:http://www.cnblogs.com/
 [codecsdn]:https://code.csdn.net/
@@ -24,6 +29,10 @@
 [gitcafe]:https://gitcafe.com/
 [gitosc]:http://git.oschina.net/
 [linuxcn]:http://linux.cn/
+[linuxeden]:http://bbs.linuxeden.com/index.php
+[linuxforums]:http://www.linuxforums.org/
+[linuxcom]:http://www.linux.com/
+[linuxorg]:http://www.linux.org/
 [lupa]:http://www.lupaworld.com/
 [mirrsohu]:http://mirrors.sohu.com/
 [mirr163]:http://mirrors.163.com/
